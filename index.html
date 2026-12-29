@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StreamBox</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="navbar">
+    <a href="#" class="logo" data-view="home">STREAMBOX</a>
+    <nav>
+      <button class="nav-link active" data-view="home">Home</button>
+      <button class="nav-link" data-view="tv">TV Shows</button>
+      <button class="nav-link" data-view="movie">Movies</button>
+      <button class="nav-link" data-view="list">My List</button>
+    </nav>
+    <input type="search" id="search" placeholder="🔍 Search titles or genres" aria-label="Search">
+    <button class="avatar" id="avatar" title="Profile">N</button>
+  </header>
+
+  <section id="hero">
+    <div class="hero-text">
+      <h1 id="hero-title"></h1>
+      <p id="hero-meta"></p>
+      <p id="hero-desc"></p>
+      <button class="btn light" id="hero-play">▶ Play</button>
+      <button class="btn grey" id="hero-info">ⓘ More Info</button>
+    </div>
+  </section>
+
+  <div id="filters"></div>
+  <main id="rows"></main>
+  <footer>A learning project by Neena. Not affiliated with any streaming service.</footer>
+
+  <dialog id="modal">
+    <button id="close" aria-label="Close">✕</button>
+    <video id="video" controls playsinline></video>
+    <img id="modal-img" alt="">
+    <div class="modal-body">
+      <h2 id="modal-title"></h2>
+      <p id="modal-meta"></p>
+      <p id="modal-desc"></p>
+      <button class="btn light" id="modal-play">▶ Play</button>
+      <button class="btn grey" id="modal-list"></button>
+    </div>
+  </dialog>
+
+  <div id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
